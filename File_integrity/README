@@ -1,0 +1,13 @@
+=Generate Hash (Directory)
+python fileIntegrityPJ.py generate "REPLACE WITH FILE PATH" stored_hashes
+
+=Generate Hash (Individual Files)
+python fileIntegrityPJ.py generate "REPLACE WITH FILE PATH" stored_hashes
+
+
+
+=Verify Hash (Directory)
+python fileIntegrityPJ.py verify "REPLACE WITH FILE PATH" stored_hashes
+
+=Verify Hash (Individual Files)
+python fileIntegrityPJ.py verify "REPLACE WITH FILE PATH" stored_hashes
